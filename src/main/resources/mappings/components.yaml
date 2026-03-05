@@ -1,0 +1,404 @@
+# compose-to-arkui component mappings
+# Format:
+#   compose_name:
+#     arkui: ArkUI component name
+#     props: map of compose prop → arkui method
+#     modifiers: map of Modifier.xxx → .arkuiMethod
+#     notes: optional human-readable note
+
+# ─── Layout ──────────────────────────────────────────────────────────────────
+
+Column:
+  arkui: Column
+  wrapChildren: true
+  props:
+    verticalArrangement: justifyContent
+    horizontalAlignment: alignItems
+  arrangementMap:
+    Arrangement.Top:          FlexAlign.Start
+    Arrangement.Bottom:       FlexAlign.End
+    Arrangement.Center:       FlexAlign.Center
+    Arrangement.SpaceBetween: FlexAlign.SpaceBetween
+    Arrangement.SpaceAround:  FlexAlign.SpaceAround
+    Arrangement.SpaceEvenly:  FlexAlign.SpaceEvenly
+  alignmentMap:
+    Alignment.Start:          HorizontalAlign.Start
+    Alignment.CenterHorizontally: HorizontalAlign.Center
+    Alignment.End:            HorizontalAlign.End
+
+Row:
+  arkui: Row
+  wrapChildren: true
+  props:
+    horizontalArrangement: justifyContent
+    verticalAlignment: alignItems
+  arrangementMap:
+    Arrangement.Start:        FlexAlign.Start
+    Arrangement.End:          FlexAlign.End
+    Arrangement.Center:       FlexAlign.Center
+    Arrangement.SpaceBetween: FlexAlign.SpaceBetween
+    Arrangement.SpaceAround:  FlexAlign.SpaceAround
+    Arrangement.SpaceEvenly:  FlexAlign.SpaceEvenly
+  alignmentMap:
+    Alignment.Top:            VerticalAlign.Top
+    Alignment.CenterVertically: VerticalAlign.Center
+    Alignment.Bottom:         VerticalAlign.Bottom
+
+Box:
+  arkui: Stack
+  wrapChildren: true
+  props:
+    contentAlignment: alignContent
+
+Spacer:
+  arkui: Blank
+  wrapChildren: false
+
+Scaffold:
+  arkui: Column
+  wrapChildren: true
+  notes: "Scaffold → Column wrapper; topBar/bottomBar children are extracted"
+
+Surface:
+  arkui: Column
+  wrapChildren: true
+  props:
+    color: backgroundColor
+    shape: borderRadius
+    elevation: shadow
+
+# ─── Basic UI ─────────────────────────────────────────────────────────────────
+
+Text:
+  arkui: Text
+  wrapChildren: false
+  props:
+    text: content
+    fontSize: fontSize
+    fontWeight: fontWeight
+    color: fontColor
+    textAlign: textAlign
+    maxLines: maxLines
+    overflow: textOverflow
+    lineHeight: lineHeight
+    letterSpacing: letterSpacing
+  fontWeightMap:
+    FontWeight.Thin:       FontWeight.Lighter
+    FontWeight.ExtraLight: FontWeight.Lighter
+    FontWeight.Light:      FontWeight.Normal
+    FontWeight.Normal:     FontWeight.Normal
+    FontWeight.Medium:     FontWeight.Medium
+    FontWeight.SemiBold:   FontWeight.Medium
+    FontWeight.Bold:       FontWeight.Bold
+    FontWeight.ExtraBold:  FontWeight.Bolder
+    FontWeight.Black:      FontWeight.Bolder
+  textAlignMap:
+    TextAlign.Start:  TextAlign.Start
+    TextAlign.End:    TextAlign.End
+    TextAlign.Center: TextAlign.Center
+
+Button:
+  arkui: Button
+  wrapChildren: false
+  extractLabel: true
+  props:
+    enabled: enabled
+  events:
+    onClick: onClick
+
+TextButton:
+  arkui: Button
+  wrapChildren: false
+  extractLabel: true
+  style: "ButtonType.Normal"
+  events:
+    onClick: onClick
+
+IconButton:
+  arkui: Button
+  wrapChildren: false
+  style: "ButtonType.Circle"
+  events:
+    onClick: onClick
+
+OutlinedButton:
+  arkui: Button
+  wrapChildren: false
+  extractLabel: true
+  style: "ButtonType.Normal"
+  events:
+    onClick: onClick
+
+ElevatedButton:
+  arkui: Button
+  wrapChildren: false
+  extractLabel: true
+  events:
+    onClick: onClick
+
+FilledTonalButton:
+  arkui: Button
+  wrapChildren: false
+  extractLabel: true
+  events:
+    onClick: onClick
+
+FloatingActionButton:
+  arkui: Button
+  wrapChildren: false
+  style: "ButtonType.Circle"
+  events:
+    onClick: onClick
+
+ExtendedFloatingActionButton:
+  arkui: Button
+  wrapChildren: false
+  extractLabel: true
+  events:
+    onClick: onClick
+
+Image:
+  arkui: Image
+  wrapChildren: false
+  props:
+    painter: src
+    contentDescription: alt
+    contentScale: objectFit
+  contentScaleMap:
+    ContentScale.Crop:    ImageFit.Cover
+    ContentScale.Fit:     ImageFit.Contain
+    ContentScale.FillBounds: ImageFit.Fill
+    ContentScale.Inside:  ImageFit.ScaleDown
+    ContentScale.None:    ImageFit.None
+
+Icon:
+  arkui: Image
+  wrapChildren: false
+  props:
+    contentDescription: alt
+    tint: fillColor
+  notes: "Icon → Image with $r resource reference"
+
+Divider:
+  arkui: Divider
+  wrapChildren: false
+  props:
+    thickness: strokeWidth
+    color: color
+
+HorizontalDivider:
+  arkui: Divider
+  wrapChildren: false
+
+VerticalDivider:
+  arkui: Divider
+  wrapChildren: false
+  extra: ".vertical(true)"
+
+# ─── Input ────────────────────────────────────────────────────────────────────
+
+TextField:
+  arkui: TextInput
+  wrapChildren: false
+  props:
+    value: text
+    label: placeholder
+    placeholder: placeholder
+    enabled: enabled
+    readOnly: enabled
+    singleLine: maxLines
+  events:
+    onValueChange: onChange
+
+OutlinedTextField:
+  arkui: TextInput
+  wrapChildren: false
+  style: "TextInputStyle.Outline"
+  props:
+    value: text
+    label: placeholder
+    placeholder: placeholder
+    enabled: enabled
+  events:
+    onValueChange: onChange
+
+BasicTextField:
+  arkui: TextInput
+  wrapChildren: false
+  props:
+    value: text
+  events:
+    onValueChange: onChange
+
+Checkbox:
+  arkui: Checkbox
+  wrapChildren: false
+  props:
+    checked: select
+    enabled: enabled
+  events:
+    onCheckedChange: onChange
+
+Switch:
+  arkui: Toggle
+  wrapChildren: false
+  constructorArgs: "{ type: ToggleType.Switch }"
+  props:
+    checked: isOn
+    enabled: enabled
+  events:
+    onCheckedChange: onChange
+
+RadioButton:
+  arkui: Radio
+  wrapChildren: false
+  props:
+    selected: checked
+    enabled: enabled
+  events:
+    onClick: onClick
+
+Slider:
+  arkui: Slider
+  wrapChildren: false
+  props:
+    value: value
+    valueRange: min_max
+    steps: step
+    enabled: enabled
+  events:
+    onValueChange: onChange
+
+# ─── Cards ────────────────────────────────────────────────────────────────────
+
+Card:
+  arkui: Column
+  wrapChildren: true
+  extraModifiers:
+    - ".borderRadius(12)"
+    - ".backgroundColor(Color.White)"
+    - ".shadow({ radius: 4, color: '#1A000000', offsetY: 2 })"
+
+ElevatedCard:
+  arkui: Column
+  wrapChildren: true
+  extraModifiers:
+    - ".borderRadius(12)"
+    - ".backgroundColor(Color.White)"
+    - ".shadow({ radius: 8, color: '#29000000', offsetY: 4 })"
+
+OutlinedCard:
+  arkui: Column
+  wrapChildren: true
+  extraModifiers:
+    - ".borderRadius(12)"
+    - ".border({ width: 1, color: '#E0E0E0' })"
+
+# ─── Lists ────────────────────────────────────────────────────────────────────
+
+LazyColumn:
+  arkui: List
+  wrapChildren: true
+  wrapperTag: ListItem
+  notes: "items { } block → ForEach inside List"
+
+LazyRow:
+  arkui: Scroll
+  wrapChildren: true
+  scrollDirection: horizontal
+  innerTag: Row
+
+LazyVerticalGrid:
+  arkui: Grid
+  wrapChildren: true
+  wrapperTag: GridItem
+
+# ─── Navigation ───────────────────────────────────────────────────────────────
+
+NavHost:
+  arkui: Navigation
+  wrapChildren: true
+  requiresPageStack: true
+  props:
+    startDestination: initialRoute
+
+TopAppBar:
+  arkui: Row
+  wrapChildren: true
+  extraModifiers:
+    - ".width('100%')"
+    - ".height(56)"
+    - ".padding({ left: 16, right: 16 })"
+    - ".backgroundColor(Color.White)"
+
+CenterAlignedTopAppBar:
+  arkui: Row
+  wrapChildren: true
+  extraModifiers:
+    - ".width('100%')"
+    - ".height(56)"
+    - ".justifyContent(FlexAlign.Center)"
+
+NavigationBar:
+  arkui: Tabs
+  wrapChildren: true
+  extra: ".barPosition(BarPosition.End)"
+
+NavigationBarItem:
+  arkui: TabContent
+  wrapChildren: true
+
+BottomNavigation:
+  arkui: Tabs
+  wrapChildren: true
+  extra: ".barPosition(BarPosition.End)"
+
+BottomNavigationItem:
+  arkui: TabContent
+  wrapChildren: true
+
+# ─── Dialogs / Sheets ─────────────────────────────────────────────────────────
+
+AlertDialog:
+  arkui: CustomDialog
+  wrapChildren: false
+  notes: "Use CustomDialogController pattern in HarmonyOS"
+
+ModalBottomSheet:
+  arkui: Panel
+  wrapChildren: true
+  extra: ".mode(PanelMode.Half)"
+
+# ─── Progress ─────────────────────────────────────────────────────────────────
+
+CircularProgressIndicator:
+  arkui: LoadingProgress
+  wrapChildren: false
+
+LinearProgressIndicator:
+  arkui: Progress
+  wrapChildren: false
+  extra: ".style(ProgressStyle.Linear)"
+
+# ─── Misc ─────────────────────────────────────────────────────────────────────
+
+Spacer:
+  arkui: Blank
+  wrapChildren: false
+
+AnimatedVisibility:
+  arkui: Column
+  wrapChildren: true
+  notes: "AnimatedVisibility → Column with .visibility(); animations need manual port"
+
+LaunchedEffect:
+  arkui: null
+  notes: "LaunchedEffect → use aboutToAppear() lifecycle method"
+
+SideEffect:
+  arkui: null
+  notes: "SideEffect → use aboutToAppear() / onPageShow()"
+
+DisposableEffect:
+  arkui: null
+  notes: "DisposableEffect → use aboutToAppear() + aboutToDisappear()"

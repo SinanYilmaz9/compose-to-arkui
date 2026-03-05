@@ -1,0 +1,198 @@
+# Compose Modifier → ArkUI chained method mappings
+# Format:
+#   modifierName:
+#     arkui: ArkUI method name
+#     argTransform: how to transform arguments (passthrough | dp_to_number | custom)
+#     template: optional string template with {args}
+
+# ─── Size ─────────────────────────────────────────────────────────────────────
+
+fillMaxWidth:
+  arkui: width
+  argTransform: passthrough_or_full
+  template: ".width({arg0} ?? '100%')"
+
+fillMaxHeight:
+  arkui: height
+  argTransform: passthrough_or_full
+  template: ".height({arg0} ?? '100%')"
+
+fillMaxSize:
+  arkui: size
+  template: ".width('100%').height('100%')"
+
+width:
+  arkui: width
+  argTransform: dp_to_number
+  template: ".width({arg0})"
+
+height:
+  arkui: height
+  argTransform: dp_to_number
+  template: ".height({arg0})"
+
+size:
+  arkui: size
+  argTransform: dp_to_number
+  template: ".width({arg0}).height({arg0})"
+
+wrapContentWidth:
+  arkui: width
+  template: ".width('auto')"
+
+wrapContentHeight:
+  arkui: height
+  template: ".height('auto')"
+
+wrapContentSize:
+  template: ".width('auto').height('auto')"
+
+defaultMinSize:
+  template: ".constraintSize({ minWidth: {arg0}, minHeight: {arg1} })"
+
+# ─── Padding ─────────────────────────────────────────────────────────────────
+
+padding:
+  arkui: padding
+  argTransform: padding_smart
+  # handles: padding(16.dp), padding(horizontal=8.dp, vertical=4.dp), padding(start=..., top=..., end=..., bottom=...)
+  templates:
+    all:        ".padding({arg0})"
+    horizontal: ".padding({ left: {horizontal}, right: {horizontal} })"
+    vertical:   ".padding({ top: {vertical}, bottom: {vertical} })"
+    full:       ".padding({ left: {start}, top: {top}, right: {end}, bottom: {bottom} })"
+
+# ─── Background & appearance ──────────────────────────────────────────────────
+
+background:
+  arkui: backgroundColor
+  argTransform: color_expr
+  template: ".backgroundColor({color})"
+
+clip:
+  arkui: borderRadius
+  argTransform: extract_radius
+  template: ".borderRadius({radius})"
+  # RoundedCornerShape(8.dp) → 8
+  # CircleShape → 9999
+
+border:
+  arkui: border
+  template: ".border({ width: {width}, color: {color} })"
+
+shadow:
+  arkui: shadow
+  template: ".shadow({ radius: {elevation}, color: '#29000000' })"
+
+alpha:
+  arkui: opacity
+  template: ".opacity({arg0})"
+
+rotate:
+  arkui: rotate
+  template: ".rotate({ angle: {arg0} })"
+
+scale:
+  arkui: scale
+  template: ".scale({ x: {scaleX}, y: {scaleY} })"
+
+offset:
+  arkui: offset
+  template: ".offset({ x: {x}, y: {y} })"
+
+zIndex:
+  arkui: zIndex
+  template: ".zIndex({arg0})"
+
+# ─── Interaction ─────────────────────────────────────────────────────────────
+
+clickable:
+  arkui: onClick
+  template: ".onClick(() => { {onClick} })"
+
+combinedClickable:
+  arkui: onClick
+  template: ".onClick(() => { {onClick} }).onLongPress(() => { {onLongClick} })"
+
+toggleable:
+  arkui: onClick
+  template: ".onClick(() => { {onValueChange} })"
+
+scrollable:
+  arkui: scrollable
+  template: ".scrollable(ScrollDirection.Vertical)"
+
+horizontalScroll:
+  template: ".scrollable(ScrollDirection.Horizontal)"
+
+verticalScroll:
+  template: ".scrollable(ScrollDirection.Vertical)"
+
+draggable:
+  template: "/* draggable: use gesture bindings in ArkUI */"
+
+# ─── Layout ──────────────────────────────────────────────────────────────────
+
+weight:
+  arkui: layoutWeight
+  template: ".layoutWeight({arg0})"
+
+align:
+  arkui: align
+  argTransform: alignment_map
+  template: ".align({alignment})"
+
+alignSelf:
+  arkui: alignSelf
+  template: ".alignSelf(ItemAlign.{arg0})"
+
+absoluteOffset:
+  template: ".position({ x: {x}, y: {y} })"
+
+layoutId:
+  template: ".id('{arg0}')"
+
+# ─── Semantics / Accessibility ───────────────────────────────────────────────
+
+semantics:
+  template: ".accessibilityDescription('{contentDescription}')"
+
+testTag:
+  template: ".id('{arg0}')"
+
+# ─── Drawing ─────────────────────────────────────────────────────────────────
+
+drawBehind:
+  template: "/* drawBehind: use Canvas component in ArkUI */"
+
+drawWithCache:
+  template: "/* drawWithCache: use Canvas component in ArkUI */"
+
+# ─── Alignment maps ──────────────────────────────────────────────────────────
+
+alignmentMap:
+  Alignment.TopStart:     Alignment.TopStart
+  Alignment.TopCenter:    Alignment.Top
+  Alignment.TopEnd:       Alignment.TopEnd
+  Alignment.CenterStart:  Alignment.Start
+  Alignment.Center:       Alignment.Center
+  Alignment.CenterEnd:    Alignment.End
+  Alignment.BottomStart:  Alignment.BottomStart
+  Alignment.BottomCenter: Alignment.Bottom
+  Alignment.BottomEnd:    Alignment.BottomEnd
+
+# ─── Color mappings ──────────────────────────────────────────────────────────
+
+colorMap:
+  Color.Black:       Color.Black
+  Color.White:       Color.White
+  Color.Red:         Color.Red
+  Color.Green:       Color.Green
+  Color.Blue:        Color.Blue
+  Color.Yellow:      Color.Yellow
+  Color.Cyan:        Color.Blue
+  Color.Magenta:     Color.Pink
+  Color.Gray:        Color.Gray
+  Color.LightGray:   Color.Gray
+  Color.DarkGray:    Color.Gray
+  Color.Transparent: Color.Transparent
