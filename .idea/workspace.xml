@@ -5,183 +5,24 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="053810ba-2ae6-49a0-b599-817c75d6a960" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/../KMPHarmonyC/entry/src/main/cpp/libkmp_shared.a" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../KMPHarmonyC/entry/src/main/cpp/libkmp_shared_api.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CommentReply-master/features/home/src/main/resources/base/media/comment_list_translated.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/agconnect-services.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/build.gradle" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/proguard-rules.pro" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/androidTest/java/app/sinanyilmazdev/crazyshoppingcart/ExampleInstrumentedTest.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/AndroidManifest.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/MainActivity.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/beans/Goods.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/beans/ShopCart.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/beans/World.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/camera/LensEnginePreview.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/transactor/HandKeypointTransactor.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/util/ActivityViewBindingDelegate.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/util/CrazyShoppingSurfaceHolder.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/util/GameUtils.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/views/GameGraphic.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/views/overlay/BaseGraphic.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/java/app/sinanyilmazdev/crazyshoppingcart/views/overlay/GraphicOverlay.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/babyclothes.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/back.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/backgroundwall.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/banana.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/basketball.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/button.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/coat.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/endbackground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/ground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/hand.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/hat.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/scorebox.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/shoes.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/shoppingcart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/slipper.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-hdpi/startbackground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/babyclothes.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/back.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/backgroundwall.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/banana.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/basketball.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/button.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/coat.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/endbackground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/ground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/hand.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/hat.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/scorebox.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/shoes.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/shoppingcart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/slipper.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-mdpi/startbackground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/babyclothes.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/back.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/backgroundwall.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/banana.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/basketball.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/button.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/coat.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/endbackground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/ground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/hand.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/hat.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/scorebox.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/shoes.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/shoppingcart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/slipper.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xhdpi/startbackground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/babyclothes.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/back.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/backgroundwall.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/banana.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/basketball.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/button.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/coat.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/endbackground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/ground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/hand.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/hat.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/scorebox.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/shoes.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/shoppingcart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/slipper.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxhdpi/startbackground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/babyclothes.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/back.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/backgroundwall.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/banana.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/basketball.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/button.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/coat.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/endbackground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/ground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/hand.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/hat.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/scorebox.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/shoes.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/shoppingcart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/slipper.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable-xxxhdpi/startbackground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/layout/activity_main.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-hdpi/shoppingcart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-mdpi/shoppingcart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-xhdpi/shoppingcart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-xxhdpi/shoppingcart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/mipmap-xxxhdpi/shoppingcart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/values-night/themes.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/values/colors.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/values/strings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/values/themes.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/xml/backup_rules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/app/src/test/java/app/sinanyilmazdev/crazyshoppingcart/ExampleUnitTest.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/build.gradle" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/gradle.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/gradlew" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/gradlew.bat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../CrazyShoppingCart-main/settings.gradle" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_airline.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_airline_long.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_boarding_92.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_boarding_pass.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_chevron.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_flight_92.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_plane.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_seat.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_separator.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_thy_logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_thy_logo_flex.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/common/images/ic_thy_logo_with_title.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/boardingPass/boardingPass.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/boardingPass/boardingPass.hml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/boardingPass/boardingPass.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/boardingPass/syncError.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/boardingPass/syncError.hml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/boardingPass/syncError.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/boardingPassDetail/boardingPassDetail.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/boardingPassDetail/boardingPassDetail.hml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/boardingPassDetail/boardingPassDetail.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/flightDetail/flightDetail.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/flightDetail/flightDetail.hml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/flightDetail/flightDetail.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/flightStatus/flightStatus.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/flightStatus/flightStatus.hml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/flightStatus/flightStatus.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/index/index.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/index/index.hml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/index/index.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/main/main.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/main/main.hml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/main/main.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/utils/dateUtils.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/utils/utils.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/wearenginesdk/wearengine.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HarmonyOS/THYSmart/entry/src/main/js/default/pages/wearenginesdk/wearengine.js.sha256" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../deneme/MoMarket" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../hms-wear-engine-demo-master/Lite wearable devices/WearEngineLiteWearableDemo/entry/src/main/resources/base/element/string.json" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ci.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradlew" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradlew.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/com/composearkui/Converter.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/com/composearkui/cli/Main.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/com/composearkui/generator/ArkUIGenerator.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/com/composearkui/ir/IRModels.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/com/composearkui/mappings/MappingRegistry.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/com/composearkui/parser/ComposeParser.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/mappings/components.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/mappings/modifiers.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/kotlin/com/composearkui/ConversionTest.kt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -201,7 +42,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
   <component name="GradleScriptDefinitionsStorage" workingDir="$PROJECT_DIR$" gradleHome="$USER_HOME$/.gradle/wrapper/dists/gradle-9.0.0-bin/d6wjpkvcgsg3oed0qlfss3wgl/gradle-9.0.0" javaHome="$USER_HOME$/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home" gradleVersion="9.0.0" />
   <component name="ProjectColorInfo">{
@@ -219,7 +60,7 @@
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "dev",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/admin/Desktop/compose-to-arkui",
     "nodejs_package_manager_path": "npm",
@@ -263,6 +104,7 @@
       <updated>1772527419504</updated>
       <workItem from="1772527421096" duration="7703000" />
       <workItem from="1772607352516" duration="4443000" />
+      <workItem from="1772711851969" duration="777000" />
     </task>
     <servers />
   </component>

@@ -60,20 +60,20 @@ class ConvertCommand : CliktCommand(
 
                 if (!quiet) {
                     val s = result.stats
-                    echo("✅ Done → ${outFile.absolutePath}")
+                    echo("Done → ${outFile.absolutePath}")
                     echo("")
-                    echo("   📊 Components : ${s.mappedComponents}/${s.totalComponents} mapped (${s.coveragePercent}% coverage)")
+                    echo("Components : ${s.mappedComponents}/${s.totalComponents} mapped (${s.coveragePercent}% coverage)")
                     if (s.heuristicComponents > 0)
-                        echo("   🔮 Heuristic  : ${s.heuristicComponents} component(s) via name-matching")
+                        echo("Heuristic  : ${s.heuristicComponents} component(s) via name-matching")
                     if (s.unknownComponents > 0)
-                        echo("   ⚠️  Unknown    : ${s.unknownComponents} component(s) → TODO comments in output")
+                        echo("Unknown    : ${s.unknownComponents} component(s) → TODO comments in output")
                     if (s.stateVars > 0)
-                        echo("   💾 State vars : ${s.stateVars}")
+                        echo("State vars : ${s.stateVars}")
                     if (s.navRoutes > 0)
-                        echo("   🗺️  Nav routes : ${s.navRoutes}")
+                        echo("Nav routes : ${s.navRoutes}")
                 }
 
-                result.warnings.forEach { echo("   ⚠️  $it") }
+                result.warnings.forEach { echo("$it") }
 
                 if (showIr) {
                     System.err.println("\n--- IR (Intermediate Representation) ---")
@@ -82,7 +82,7 @@ class ConvertCommand : CliktCommand(
             }
 
             is ConversionResult.Error -> {
-                echo("❌ ${result.message}", err = true)
+                echo("${result.message}", err = true)
             }
         }
     }
@@ -131,8 +131,8 @@ class ConvertDirCommand : CliktCommand(
                     val outFile = File(outDir, "${file.nameWithoutExtension}.ets")
                     outFile.writeText(result.code)
                     val s = result.stats
-                    echo("  ✅ ${file.name} → ${outFile.name}  [${s.coveragePercent}% coverage]")
-                    result.warnings.forEach { echo("     ⚠️  $it") }
+                    echo("  ${file.name} → ${outFile.name}  [${s.coveragePercent}% coverage]")
+                    result.warnings.forEach { echo("  $it") }
                     synchronized(converter) {
                         success++
                         totalMapped += s.mappedComponents
@@ -140,7 +140,7 @@ class ConvertDirCommand : CliktCommand(
                     }
                 }
                 is ConversionResult.Error -> {
-                    echo("  ❌ ${file.name}: ${result.message}", err = true)
+                    echo("  ${file.name}: ${result.message}", err = true)
                     synchronized(converter) { failed++ }
                 }
             }
@@ -157,8 +157,8 @@ class ConvertDirCommand : CliktCommand(
 
         echo("")
         echo("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
-        echo("✅ $success converted   ❌ $failed failed")
-        echo("📊 Overall coverage: $overallCoverage%")
-        echo("📁 Output: ${outDir.absolutePath}")
+        echo("$success converted  $failed failed")
+        echo("Overall coverage: $overallCoverage%")
+        echo("Output: ${outDir.absolutePath}")
     }
 }
