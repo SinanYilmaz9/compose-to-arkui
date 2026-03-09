@@ -6,8 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="053810ba-2ae6-49a0-b599-817c75d6a960" name="Changes" comment="">
       <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/build.gradle.kts" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/ci.yml" afterDir="false" />
@@ -104,7 +102,7 @@
       <updated>1772527419504</updated>
       <workItem from="1772527421096" duration="7703000" />
       <workItem from="1772607352516" duration="4443000" />
-      <workItem from="1772711851969" duration="777000" />
+      <workItem from="1772711851969" duration="2948000" />
     </task>
     <servers />
   </component>
